@@ -3,6 +3,10 @@
 <h3 align="center">Recoverable Identity Protection for Animatable Digital Humans</h3>
 
 <p align="center">
+  This repository contains the official implementation of <em>KeyAvatar: Recoverable Identity Protection for Animatable Digital Humans</em>, accepted at <strong>AAAI-27</strong> (2027).
+</p>
+
+<p align="center">
   <strong>Identity anonymization · Key-conditioned recovery · Animation preservation</strong>
 </p>
 
