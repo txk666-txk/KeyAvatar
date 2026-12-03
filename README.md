@@ -211,4 +211,6 @@ KeyAvatar/
 
 ## Acknowledgments
 
+This work was supported by the National Natural Science Foundation of China (No.62602164 and No.62471167), the Zhejiang Provincial Natural Science Foundation of China (No.LQN26F020057) and the Joint Research Project of the Yangtze River Delta Science and Technology Innovation Community (No.2025CSJGG01900).
+
 This implementation builds on [MeGA](https://github.com/conallwang/MeGA), [FLAME](https://flame.is.tue.mpg.de/), [NeRSemble](https://tobias-kirschstein.github.io/nersemble/), [facenet-pytorch](https://github.com/timesler/facenet-pytorch), and [nvdiffrast](https://github.com/NVlabs/nvdiffrast). Please refer to the upstream projects for their resource access and license terms.
