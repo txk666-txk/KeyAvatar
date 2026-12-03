@@ -1,0 +1,5 @@
+view_000.png,cam_222200042,${KEYAVATAR_DATA_ROOT}/nersemble/104/104_EMO-2_v16_DS2-0.5x_lmkSTAR_teethV3_SMOOTH_offsetS_whiteBg_maskBelowLine/images/00013_00.png
+view_001.png,cam_222200044,${KEYAVATAR_DATA_ROOT}/nersemble/104/104_EMO-4_v16_DS2-0.5x_lmkSTAR_teethV3_SMOOTH_offsetS_whiteBg_maskBelowLine/images/00023_01.png
+view_002.png,cam_222200046,${KEYAVATAR_DATA_ROOT}/nersemble/104/104_EMO-1_v16_DS2-0.5x_lmkSTAR_teethV3_SMOOTH_offsetS_whiteBg_maskBelowLine/images/00000_02.png
+view_003.png,cam_222200045,${KEYAVATAR_DATA_ROOT}/nersemble/104/104_EXP-3_v16_DS2-0.5x_lmkSTAR_teethV3_SMOOTH_offsetS_whiteBg_maskBelowLine/images/00033_14.png
+view_004.png,cam_222200041,${KEYAVATAR_DATA_ROOT}/nersemble/104/104_EXP-5_v16_DS2-0.5x_lmkSTAR_teethV3_SMOOTH_offsetS_whiteBg_maskBelowLine/images/00082_07.png

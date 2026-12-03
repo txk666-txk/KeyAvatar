@@ -1,0 +1,21 @@
+# CUDA-bound packages are installed by create_env.sh:
+#   torch==2.0.1+cu118, torchvision==0.15.2+cu118,
+#   torchaudio==2.0.2+cu118, pytorch3d==0.7.4, nvdiffrast==0.3.0
+numpy==1.23.1
+scipy==1.10.1
+numba==0.57.1
+opencv-python==4.7.0.72
+PyYAML==6.0.1
+tqdm==4.66.1
+Pillow==9.5.0
+requests==2.31.0
+lpips==0.1.4
+kornia==0.6.12
+tensorboard==2.12.3
+sparse==0.14.0
+trimesh==3.23.5
+roma==1.4.4
+chumpy==0.70
+ninja==1.11.1.1
+onnx==1.14.1
+onnxruntime==1.15.1
